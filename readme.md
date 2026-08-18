@@ -5,7 +5,7 @@ An interactive HR Analytics Dashboard built in Tableau to monitor workforce demo
 ## 📊 Dashboard Preview
 
 <!-- Ensure your image is named 'hr_dashboard.jpg' and placed in the 'assets' folder -->
-![HR Analytics Dashboard](assets/assets/hr dashboard.png)
+![HR Analytics Dashboard](assets/hr%20dashboard.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 * **Employee Count**: Tracks the total number of employees in the organization.[cite: 1]
