@@ -1,29 +1,39 @@
 # HR Analytics Dashboard (Tableau)
 
-An interactive HR Analytics Dashboard built in Tableau to monitor workforce demographics, track employee turnover, and uncover key retention strategies. 
+An interactive HR Analytics Dashboard built in Tableau to monitor workforce demographics, track employee turnover, and uncover key retention strategies.
+
+**Tools:** Tableau · Calculated Fields · Parameters · Data Visualization
 
 ## 📊 Dashboard Preview
 
-<!-- Ensure your image is named 'hr_dashboard.jpg' and placed in the 'assets' folder -->
 ![HR Analytics Dashboard](assets/hr%20dashboard.png)
 
 ## 📈 Key Performance Indicators (KPIs)
-* **Employee Count**: Tracks the total number of employees in the organization.[cite: 1]
-* **Attrition count**: Calculates the total number of employees who have left, using a custom calculated field.[cite: 1]
-* **Attrition rate**: Measures the percentage of attrition against the total employee count.[cite: 1]
-* **Active Employees**: Displays the current active workforce by subtracting attrition from the total count.[cite: 1]
-* **Avg. Age**: Shows the average age of the employees.[cite: 1]
+* **Employee Count**: Tracks the total number of employees in the organization.
+* **Attrition Count**: Calculates the total number of employees who have left, using a custom calculated field.
+* **Attrition Rate**: Measures the percentage of attrition against the total employee count.
+* **Active Employees**: Displays the current active workforce by subtracting attrition from the total count.
+* **Avg. Age**: Shows the average age of the employees.
 
 ## 📉 Visualizations & Insights
 The dashboard provides a comprehensive view of employee data through the following visualizations:
-* **Department wise attrition**: A chart showing attrition distribution across different departments.[cite: 1]
-* **No.of employee by age**: A visualization displaying employee distribution across different age bins.[cite: 1]
-* **Job satisfaction rating**: Analyzes job satisfaction levels across various job roles.[cite: 1]
-* **Education field wise attrition**: Highlights attrition based on the educational backgrounds of employees.[cite: 1]
-* **Attrition rate by gender of different age group**: Details gender-based attrition split by specific age bands.[cite: 1]
+* **Department-wise attrition**: Attrition distribution across different departments.
+* **Employees by age**: Employee distribution across different age bins.
+* **Job satisfaction rating**: Job satisfaction levels across various job roles.
+* **Education field-wise attrition**: Attrition based on the educational backgrounds of employees.
+* **Attrition rate by gender and age group**: Gender-based attrition split by specific age bands.
 
 ## 🛠️ Data Source & Technical Details
-* The dashboard is powered by the `HR Data` dataset.[cite: 1]
-* The dataset contains 1470 employee records used for the analysis.[cite: 1]
-* The project utilizes advanced Tableau features including custom calculated fields and parameter-driven age bins.[cite: 1]
+* The dashboard is powered by the `HR Data` dataset containing **1,470 employee records**.
+* The project uses Tableau features including custom calculated fields and parameter-driven age bins.
 
+## 📁 Files in this Repository
+| File | Description |
+|---|---|
+| `hr analyts tableau.twb` | Tableau workbook (open in Tableau Desktop / Tableau Public) |
+| `HR Analytics Dashboard Presentation.pptx` | Presentation summarising the dashboard and insights |
+| `assets/hr dashboard.png` | Dashboard screenshot |
+
+## 👩‍💼 Author
+**Kritika Pandey** — HR & Data Analyst
+[LinkedIn](https://www.linkedin.com/in/kritika-pandey-25b387420) · [Portfolio](https://kritikapandey253.github.io/portfolio-hr-analytic/) · [GitHub](https://github.com/kritikapandey253)
