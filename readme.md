@@ -1,6 +1,10 @@
 # HR Analytics Dashboard (Tableau)
 
+[![GitHub stars](https://img.shields.io/github/stars/kritikapandey253/HR-Analytics-dashboard-tableau?style=social)](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau/stargazers)
+
 **[▶ Open the live dashboard](https://kritikapandey253.github.io/HR-Analytics-dashboard-tableau/)**
+
+[![Live dashboard preview](assets/live-dashboard.png)](https://kritikapandey253.github.io/HR-Analytics-dashboard-tableau/)
 
 An interactive HR Analytics Dashboard built in Tableau to monitor workforce demographics, track employee turnover, and uncover key retention strategies.
 
@@ -77,6 +81,10 @@ The dashboard provides a comprehensive view of employee data through the followi
 - A portfolio project on a sample HR dataset of 1,470 records
 - The workbook needs Tableau Desktop or Tableau Public
 - It does not refresh on its own
+
+---
+
+**⭐ If you find this project useful, please give it a star.**
 
 ---
 
