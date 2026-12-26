@@ -1,5 +1,7 @@
 # HR Analytics Dashboard (Tableau)
 
+**[▶ Open the live dashboard](https://kritikapandey253.github.io/HR-Analytics-dashboard-tableau/)**
+
 An interactive HR Analytics Dashboard built in Tableau to monitor workforce demographics, track employee turnover, and uncover key retention strategies.
 
 **Tools:** Tableau · Calculated Fields · Parameters · Data Visualization
